@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Bouquet Just for You</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #fff0f6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #6b1d3a;
+    }
+    .card {
+      background: white;
+      border-radius: 24px;
+      padding: 24px;
+      max-width: 420px;
+      width: 90%;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .heart {
+      font-size: 2rem;
+      animation: pulse 1.5s infinite;
+      margin-top: 12px;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+    footer {
+      margin-top: 16px;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- SVG Bouquet -->
+    <svg width="100%" viewBox="0 0 300 300" aria-label="Pink flower bouquet">
+      <defs>
+        <radialGradient id="petal" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#ffd1e8" />
+          <stop offset="100%" stop-color="#ff5fa2" />
+        </radialGradient>
+      </defs>
+
+      <!-- Stems -->
+      <line x1="140" y1="180" x2="120" y2="260" stroke="#4caf50" stroke-width="6" />
+      <line x1="160" y1="180" x2="150" y2="260" stroke="#43a047" stroke-width="6" />
+      <line x1="180" y1="190" x2="180" y2="260" stroke="#66bb6a" stroke-width="6" />
+
+      <!-- Flower 1 -->
+      <g transform="translate(120,150)">
+        <circle r="28" fill="url(#petal)" />
+        <circle r="10" fill="#ffeb3b" />
+      </g>
+
+      <!-- Flower 2 -->
+      <g transform="translate(160,140)">
+        <circle r="30" fill="url(#petal)" />
+        <circle r="11" fill="#fff176" />
+      </g>
+
+      <!-- Flower 3 -->
+      <g transform="translate(190,160)">
+        <circle r="26" fill="url(#petal)" />
+        <circle r="9" fill="#ffee58" />
+      </g>
+
+      <!-- Wrap -->
+      <polygon points="90,260 210,260 150,200" fill="#f8bbd0" opacity="0.9" />
+    </svg>
+
+    <h1>These flowers are for you 🌸</h1>
+    <p>
+      I know I can’t send you real flowers right now,
+      but I hope this little bouquet makes you smile.
+      Every petal here carries my love, hugs,
+      and all the moments we’ll share soon.
+    </p>
+    <div class="heart">💗</div>
+    <footer>
+      From me, always thinking of you.
+    </footer>
+  </div>
+</body>
+</html>
